@@ -14,3 +14,22 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+## 🚀 Installation & Setup
+
+1.  **Clone the Repository:**
+    ```bash
+    git clone [https://github.com/YourUsername/YourRepoName.git](https://github.com/YourUsername/YourRepoName.git)
+    ```
+
+2.  **Navigate to the Project Directory:**
+    ```bash
+    cd YourRepoName
+    ```
+
+3.  **Install Dependencies:**
+    This command reads the package.json file and installs all necessary packages, including Vite.
+    ```bash
+    npm install
+    ```
