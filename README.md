@@ -20,12 +20,12 @@ If you are developing a production application, we recommend using TypeScript wi
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/YourUsername/YourRepoName.git](https://github.com/YourUsername/YourRepoName.git)
+    git clone (https://github.com/GervillCaintapan149/BraveGenAssessment.git)
     ```
 
 2.  **Navigate to the Project Directory:**
     ```bash
-    cd YourRepoName
+    cd BraveGenAssessment
     ```
 
 3.  **Install Dependencies:**
@@ -33,3 +33,11 @@ If you are developing a production application, we recommend using TypeScript wi
     ```bash
     npm install
     ```
+    ## ▶️ Usage
+
+### Development Server
+
+To run the project in development mode with hot-reloading:
+
+```bash
+npm run dev
